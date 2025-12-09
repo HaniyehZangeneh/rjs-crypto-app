@@ -1,0 +1,40 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 450px;
+  margin: auto;
+}
+
+.pagination button {
+  width: 100px;
+  height: 30px;
+  background-color: goldenrod;
+  border-radius: 5px;
+  border: none;
+  font-weight: bold;
+}
+
+.pagination p {
+  border: 2px solid goldenrod;
+  width: 30px;
+  height: 30px;
+  line-height: 25px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.selected {
+  background-color: goldenrod;
+  color: #242424;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  line-height: 25px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.disabled {
+  opacity: 0.3;
+}

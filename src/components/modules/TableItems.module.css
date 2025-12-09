@@ -1,0 +1,18 @@
+.symbol {
+  display: flex;
+  align-items: center;
+}
+
+.symbol img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.success {
+  color: #04b974;
+}
+
+.error {
+  color: #fd3737;
+}
